@@ -1,0 +1,6 @@
+{
+  "name": "Raxifygram",
+  "description": "Raxifygram — Social photo and reels platform with verified creators, music tracks, Instagram-style reporting, admin moderation panel, and live support recovery.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
